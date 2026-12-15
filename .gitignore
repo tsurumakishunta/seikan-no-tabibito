@@ -1,0 +1,11 @@
+# Publish only the finished game and its accompanying documentation.
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/THIRD_PARTY_NOTICES.md
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
+!/screenshots/
+!/screenshots/selection.png
